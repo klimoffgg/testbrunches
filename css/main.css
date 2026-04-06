@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'MyFont';
+    src: url('https://fonts.googleapis.com/css2?family=Aldrich&family=Poppins:wght@400;500;700;800&display=swap');
+}
+body{
+    font-family: 'MyFont', Arial, sans-serif;
+}
+.main_container{
+    background: linear-gradient(161deg, #428DC7, #421E1E 65%);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.header{
+    display: flex;
+    width: 50vh;
+    height: 150px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(161deg, #7742C7, #852121 80%);
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+.btn_to_start{
+    background-color: black;
+    border: 0px;
+    color: white;
+    width: 35%;
+    height: 25%;
+    border-radius: 15px;
+}
